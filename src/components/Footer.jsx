@@ -45,7 +45,7 @@ const Footer = () => {
           </div> */}
 
           {/* Contact */}
-          <div className="self-center">
+          {/* <div className="self-center">
             <h3 className="text-xl font-semibold mb-4">Contact</h3>
             <div className="flex space-x-6">
               <a
@@ -94,7 +94,7 @@ const Footer = () => {
                 </svg>
               </a>
             </div>
-          </div>
+          </div> */}
         </div>
 
         {/* Bottom Bar */}
